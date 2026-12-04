@@ -26,7 +26,7 @@ while True:
             print("Tâche ajoutée avec succès.")
 
     elif choix == "2":
-        if len(taches) == 0:
+        if not taches:
             print("Aucune tâche disponible.")
         else:
             for i, tache in enumerate(taches, start=1):
@@ -47,7 +47,7 @@ while True:
             print("Aucune tâche trouvée.")
 
     elif choix == "4":
-        if len(taches) == 0:
+        if not taches:
             print("Aucune tâche disponible.")
         else:
             try:
@@ -68,7 +68,7 @@ while True:
                 print("Veuillez saisir un numéro valide.")
 
     elif choix == "5":
-        if len(taches) == 0:
+        if not taches:
             print("Aucune tâche disponible.")
         else:
             try:
@@ -89,7 +89,7 @@ while True:
                 print("Veuillez saisir un numéro valide.")
 
     elif choix == "6":
-        if len(taches) == 0:
+        if not taches:
             print("Aucune tâche disponible.")
         else:
             try:
